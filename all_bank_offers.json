@@ -560,32 +560,25 @@
     "category": "線上購物"
   },
   {
-    "title": "【中信卡】蝦皮",
-    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/online-shopping/ec-shopee.html",
-    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/shopee2.jpg",
-    "bank": "中國信託",
-    "category": "線上購物"
-  },
-  {
     "title": "【中信卡】PChome",
-    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/online-shopping/ec-pchome.html",
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/online-shopping/index.html",
     "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/PChome.jpg",
     "bank": "中國信託",
     "category": "線上購物"
   },
   {
     "title": "【中信卡】博客來",
-    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/online-shopping/ec-shopping.html",
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/online-shopping/index.html",
     "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/BOOK1.jpg",
     "bank": "中國信託",
     "category": "線上購物"
   },
   {
-    "title": "23",
-    "url": "http://www.taiwantaxi.com.tw/",
-    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/Redeem000001.jpg",
+    "title": "【中信卡】蝦皮",
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/online-shopping/index.html",
+    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/shopee2.jpg",
     "bank": "中國信託",
-    "category": "更多優惠"
+    "category": "線上購物"
   },
   {
     "title": "【中信卡】台灣大車隊",
@@ -640,13 +633,6 @@
     "title": "【中信卡】ViVi PARK",
     "url": "http://www.vivi-park.com",
     "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/Redeem000092.jpg",
-    "bank": "中國信託",
-    "category": "更多優惠"
-  },
-  {
-    "title": "【中信卡】離開地球90分鐘",
-    "url": "https://www.opentix.life/event/2090423047773200384?srsltid=AU7gw4VHuQzkeArGJZhNG_Fwjf9fNd1Pbu831C4ZunQ3W-jTfisGQdbG",
-    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/EARTH1129.jpg",
     "bank": "中國信託",
     "category": "更多優惠"
   },
@@ -742,9 +728,51 @@
     "category": "信用卡優惠"
   },
   {
+    "title": "PChome 24h購物 刷卡優惠 (12/16~12/31)",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_3.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E7%B6%B2%E8%B3%BCapp/PC_1050x630_new_3.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "蝦皮購物 12月狂購盛典\n(12/16~12/31)",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_2.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E7%B6%B2%E8%B3%BCapp/shopee3.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "momo購物網 刷卡優惠 (12/16~12/31)",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_3.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E7%B6%B2%E8%B3%BCapp/momo_new_1050x630_.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
     "title": "CUBE動漫祭X 2026台灣角川感謝祭",
     "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/entertainment/2026/KADOKAWA-Festival.html",
     "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/entertainment/%E8%A7%92%E5%B7%9D%E6%84%9F%E8%AC%9D%E7%A5%AD-2.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "PChome24h購物 雙12年終慶 (12/10~12/13)",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_2.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E7%B6%B2%E8%B3%BCapp/PC_1050x630_new_4.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "momo購物網 雙12年終慶 (12/10~12/13)",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_2.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E7%B6%B2%E8%B3%BCapp/momo_new_1050x630_2.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "蝦皮購物雙12強檔\n(12/10~12/14)",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_3.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E7%B6%B2%E8%B3%BCapp/shopee2.jpg",
     "bank": "國泰世華",
     "category": "信用卡優惠"
   },
@@ -763,6 +791,13 @@
     "category": "信用卡優惠"
   },
   {
+    "title": "7-ELEVEN 聖誕節 開心價",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202612/202612_7-11.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/Shopping/7-11_KV2.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
     "title": "屈臣氏官方網路商店/APP，單筆滿額現折NT$110",
     "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202612/2026-watsons-ec-12.html",
     "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E7%B6%B2%E8%B3%BCapp/watsons1.jpg",
@@ -770,9 +805,65 @@
     "category": "信用卡優惠"
   },
   {
+    "title": "PChome 24h購物 累積滿額加碼 (12/1-12/31)",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_4.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E7%B6%B2%E8%B3%BCapp/PC_1050x630_new_2.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "PChome24h購物 雙12嘉年華 (12/1~12/15)",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/pchomeonline202612_1.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E7%B6%B2%E8%B3%BCapp/PC_1050x630_new_1.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "蝦皮購物12月購物嘉年華\n(12/01~12/15)",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/shopee202612_1.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E7%B6%B2%E8%B3%BCapp/shopee1.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "momo購物網 累積滿額加碼 (12/1~12/31)",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_4.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E7%B6%B2%E8%B3%BCapp/momo_new_1050x630_3.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "momo購物網 雙12嘉年華 (12/1~12/15)",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/momo202612_1.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E7%B6%B2%E8%B3%BCapp/momo_new_1050x630_1.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "小樹購 雙12領券加碼\nCUBE信用卡最高回饋10.3%",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/online-shopping/202612/Treebuy202612.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E7%B6%B2%E8%B3%BCapp/treebuy_1050X630_1.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "強鍋季期間於王品集團旗下聚 日式鍋物、和牛涮日式鍋物放題、青花驕麻辣鍋適用餐廳/通路，使用王品瘋美食 App 內電子錢包「瘋Pay」綁定國泰世華信用卡(不含商務卡)結帳，即享平日最高 11.3% 回饋，週末享最高 6.3% 回饋!",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/dining/202612/wowprimehotpot2026.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/Dining/website-banner-template_1050x630-3.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
     "title": "CUBE JCB信用卡 驚喜推出\nJCB冬日遊 陪您精彩每一刻",
     "url": "https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/jcbjprewards/index.html",
     "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E5%9C%8B%E5%85%A7%E5%A4%96%E6%97%85%E9%81%8A/1050x630_JCB%E5%86%AC%E6%97%A5%E9%81%8A%E5%AF%8C%E5%A3%AB%E5%B1%B1.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "RADICAL FITNESS STUDIOS開啟運動心能量",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/entertainment/2026/RF.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/entertainment/RF-website-banner-template_1050x630_01.jpg",
     "bank": "國泰世華",
     "category": "信用卡優惠"
   },
@@ -966,27 +1057,6 @@
     "category": "信用卡優惠"
   },
   {
-    "title": "解鎖你的【水逆密碼】！RADICAL FITNESS STUDIOS最高加碼10%回饋",
-    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/entertainment/2026/RF.html",
-    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/entertainment/RF-website-banner-template_1050x630_01.jpg",
-    "bank": "國泰世華",
-    "category": "信用卡優惠"
-  },
-  {
-    "title": "解鎖你的【水逆密碼】！KX PILATES最高加碼10%回饋",
-    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/entertainment/2026/KX.html",
-    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/entertainment/kx-website-banner-template_1050x630_02.jpg",
-    "bank": "國泰世華",
-    "category": "信用卡優惠"
-  },
-  {
-    "title": "解鎖你的【水逆密碼】！AntiGravity® Studios最高加碼10%回饋",
-    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/entertainment/2026/AS.html",
-    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/entertainment/AS-website-banner-template_1050x630_03.jpg",
-    "bank": "國泰世華",
-    "category": "信用卡優惠"
-  },
-  {
     "title": "韓國玩美趁現在！完成任務最高加碼3,000點回饋",
     "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/travel/202610/k-beauty.html",
     "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/%E5%9C%8B%E5%85%A7%E5%A4%96%E6%97%85%E9%81%8A/%E9%9F%93%E5%9C%8B%E7%8E%A9%E7%BE%8E_A_1050X630.jpg",
@@ -1004,13 +1074,6 @@
     "title": "寵物公園領券刷CUBE信用卡\n消費滿額享最高180點小樹點(信用卡)",
     "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202610/petpark_2026Q4.html",
     "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/Shopping/%E5%AF%B5%E7%89%A9%E5%85%AC%E5%9C%92_KV_Logo_v2.jpg",
-    "bank": "國泰世華",
-    "category": "信用卡優惠"
-  },
-  {
-    "title": "遠東SOGO就刷CUBE信用卡\n領券加碼最高享4%回饋",
-    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202609/2026sogojp.html",
-    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/Shopping/SOGOJPKV.jpg",
     "bank": "國泰世華",
     "category": "信用卡優惠"
   },
@@ -1506,7 +1569,7 @@
   },
   {
     "title": "全支付︱全家My FamiPay︱全盈+PAY 綁卡付 小樹點(信用卡)馬上折",
-    "url": "https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/TPusenow/index.html?_gl=1*gfw4ny*_gcl_au*MjExODIwMDE0Ny4xNzk1OTMwMDEx*_ga*Mjg5NzA4NjE3LjE3OTU5MzAwMTE.*_ga_T2T689XRGT*czE3OTU5MzAwMTEkbzEkZzAkdDE3OTU5MzAwMTckajU0JGwwJGgw",
+    "url": "https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/TPusenow/index.html?_gl=1*1m6cv8*_gcl_au*OTczMDIzNDAuMTc5NjAxODMzNw..*_ga*MjEyNjAxMDgzMC4xNzk2MDE4MzM3*_ga_T2T689XRGT*czE3OTYwMTgzMzckbzEkZzEkdDE3OTYwMTg1MTQkajkkbDAkaDA.",
     "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/Shopping/tpeuse%20web%20kv.jpg",
     "bank": "國泰世華",
     "category": "信用卡優惠"
@@ -1960,13 +2023,6 @@
     "category": "信用卡優惠"
   },
   {
-    "title": "網購雙11",
-    "url": "https://activity.ubot.com.tw/aws_act/2026/20261101ec/index.htm",
-    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/261030Reward9fbc04c4.jpg",
-    "bank": "聯邦銀行",
-    "category": "強打優惠"
-  },
-  {
     "title": "全聯福利中心",
     "url": "https://activity.ubot.com.tw/aws_act/2026/202611pxmart/index.htm",
     "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/261028Rewarda074869b.jpg",
@@ -2023,9 +2079,9 @@
     "category": "強打優惠"
   },
   {
-    "title": "網購雙11刷聯邦卡最高贈7,666元刷卡金！2026/11/01-2026/11/30",
-    "url": "https://activity.ubot.com.tw/aws_act/2026/20261101ec/index.htm",
-    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/261030Reward9fbc04c4.jpg",
+    "title": "全國電子",
+    "url": "https://activity.ubot.com.tw/aws_act/2026/202607elife/index.htm",
+    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/260630Reward3e740036.jpg",
     "bank": "聯邦銀行",
     "category": "強打優惠"
   },
@@ -2086,7 +2142,7 @@
     "category": "強打優惠"
   },
   {
-    "title": "全國電子",
+    "title": "全國電子刷聯邦分期滿額最高贈3,000元2026/07/01-2026/12/31",
     "url": "https://activity.ubot.com.tw/aws_act/2026/202607elife/index.htm",
     "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/260630Reward3e740036.jpg",
     "bank": "聯邦銀行",
@@ -2124,13 +2180,6 @@
     "title": "2026年聯邦飯店優惠",
     "url": "https://card.ubot.com.tw/eCard/activity/2026hotel/index.aspx",
     "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/251226Reward0952f21c.jpg",
-    "bank": "聯邦銀行",
-    "category": "強打優惠"
-  },
-  {
-    "title": "全國電子刷聯邦分期滿額最高贈3,000元2026/07/01-2026/12/31",
-    "url": "https://activity.ubot.com.tw/aws_act/2026/202607elife/index.htm",
-    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/260630Reward3e740036.jpg",
     "bank": "聯邦銀行",
     "category": "強打優惠"
   },
@@ -2303,13 +2352,6 @@
     "category": "百貨零售"
   },
   {
-    "title": "微風年末感恩祭微風卡獨享6%現抵 2026/11/12-2026/11/29",
-    "url": "https://activity.ubot.com.tw/aws_act/2026/2026breeze/index.htm",
-    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/261116Reward5392b791.jpg",
-    "bank": "聯邦銀行",
-    "category": "百貨零售"
-  },
-  {
     "title": "百貨歡慶聖誕刷聯邦最高3%回饋～再享分期0利率！  2026/11/20-2026/12/31",
     "url": "https://activity.ubot.com.tw/aws_act/2026/202611departmentstoreall/index.htm",
     "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/261120Rewardcf9d4bb2.jpg",
@@ -2352,16 +2394,16 @@
     "category": "百貨零售"
   },
   {
-    "title": "萊爾富翻翻樂送好禮",
-    "url": "https://activity.ubot.com.tw/aws_act/2026/20261111hilife/index.htm",
-    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/261110Reward95b1027c.jpg",
+    "title": "昇恆昌免稅店刷聯邦樂享免稅優惠，滿額最高贈2000元刷卡金！  2026/10/01-2026/12/31",
+    "url": "https://activity.ubot.com.tw/aws_act/2026/2026q4everrich/index.htm",
+    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/261001Reward71313dd7.jpg",
     "bank": "聯邦銀行",
     "category": "百貨零售"
   },
   {
-    "title": "微風年末感恩祭",
-    "url": "https://activity.ubot.com.tw/aws_act/2026/2026breeze/index.htm",
-    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/261116Reward5392b791.jpg",
+    "title": "萊爾富翻翻樂送好禮",
+    "url": "https://activity.ubot.com.tw/aws_act/2026/20261111hilife/index.htm",
+    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/261110Reward95b1027c.jpg",
     "bank": "聯邦銀行",
     "category": "百貨零售"
   },
@@ -2404,13 +2446,6 @@
     "title": "屈臣氏",
     "url": "https://activity.ubot.com.tw/aws_act/2026/202607drugstore/index.htm",
     "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/260626Reward5f5e64e7.jpg",
-    "bank": "聯邦銀行",
-    "category": "百貨零售"
-  },
-  {
-    "title": "昇恆昌免稅店刷聯邦樂享免稅優惠，滿額最高贈2000元刷卡金！  2026/10/01-2026/12/31",
-    "url": "https://activity.ubot.com.tw/aws_act/2026/2026q4everrich/index.htm",
-    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/261001Reward71313dd7.jpg",
     "bank": "聯邦銀行",
     "category": "百貨零售"
   },
@@ -2954,6 +2989,13 @@
     "category": "網購數位"
   },
   {
+    "title": "foodpanda刷聯邦卡不限金額筆筆享3%2026/07/01-2026/12/31",
+    "url": "https://activity.ubot.com.tw/aws_act/2026/202607delivery/index.htm",
+    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/260630Rewardbcdf5bca.jpg",
+    "bank": "聯邦銀行",
+    "category": "網購數位"
+  },
+  {
     "title": "雙11購物節",
     "url": "https://activity.ubot.com.tw/aws_act/2026/20261101momo/index.htm",
     "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/261030Rewardab9aafca.jpg",
@@ -2989,7 +3031,7 @@
     "category": "網購數位"
   },
   {
-    "title": "foodpanda刷聯邦卡不限金額筆筆享3%2026/07/01-2026/12/31",
+    "title": "foodpanda",
     "url": "https://activity.ubot.com.tw/aws_act/2026/202607delivery/index.htm",
     "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/260630Rewardbcdf5bca.jpg",
     "bank": "聯邦銀行",
@@ -3003,9 +3045,9 @@
     "category": "網購數位"
   },
   {
-    "title": "foodpanda",
-    "url": "https://activity.ubot.com.tw/aws_act/2026/202607delivery/index.htm",
-    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/260630Rewardbcdf5bca.jpg",
+    "title": "網購雙11刷聯邦卡最高贈7,666元刷卡金！2026/11/01-2026/11/30",
+    "url": "https://activity.ubot.com.tw/aws_act/2026/20261101ec/index.htm",
+    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/261030Reward9fbc04c4.jpg",
     "bank": "聯邦銀行",
     "category": "網購數位"
   },
@@ -3013,6 +3055,13 @@
     "title": "yesgogogo即食購",
     "url": "https://activity.ubot.com.tw/aws_act/2026/2026yesgogogo/index.htm",
     "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/260701Reward09bb9d49.jpg",
+    "bank": "聯邦銀行",
+    "category": "網購數位"
+  },
+  {
+    "title": "網購雙11",
+    "url": "https://activity.ubot.com.tw/aws_act/2026/20261101ec/index.htm",
+    "image": "https://activity.ubot.com.tw/App_Themes/ImgAdv/261030Reward9fbc04c4.jpg",
     "bank": "聯邦銀行",
     "category": "網購數位"
   },

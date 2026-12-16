@@ -175,7 +175,7 @@
     "category": "餐飲優惠"
   },
   {
-    "title": "22",
+    "title": "26",
     "url": "https://www.freeliving.com.tw/EVENT/ctbcrewards/",
     "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/Redeem000018.jpg",
     "bank": "中國信託",
@@ -322,16 +322,37 @@
     "category": "旅遊玩家"
   },
   {
-    "title": "【中信卡】可樂旅遊訂購迪士尼探險號",
-    "url": "https://mkt.ctbcbank.com/long/creditcard/N2026022400009_01-31/index.html",
-    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/H260302.jpg",
+    "title": "【中信卡】KKday日韓限時85折",
+    "url": "https://reurl.cc/M97VaL",
+    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/H270105.jpg",
     "bank": "中國信託",
     "category": "旅遊玩家"
   },
   {
-    "title": "【中信卡】日本九州永旺",
-    "url": "https://mkt.ctbcbank.com/long/creditcard/aeonmall/index.html",
-    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/H251231.jpg",
+    "title": "【中信卡】KKday全站行程88折",
+    "url": "https://www.kkday.com/zh-tw",
+    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/H270106.jpg",
+    "bank": "中國信託",
+    "category": "旅遊玩家"
+  },
+  {
+    "title": "【中信卡】KKday全站折1,200元",
+    "url": "https://www.kkday.com/zh-tw",
+    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/H270107.jpg",
+    "bank": "中國信託",
+    "category": "旅遊玩家"
+  },
+  {
+    "title": "【中信卡】KKday全站10%優惠",
+    "url": "https://www.kkday.com/zh-tw/affiliate/whlb/ctbcbankaff?cid=19330",
+    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/H270108.jpg",
+    "bank": "中國信託",
+    "category": "旅遊玩家"
+  },
+  {
+    "title": "【中信卡】可樂旅遊訂購迪士尼探險號",
+    "url": "https://mkt.ctbcbank.com/long/creditcard/N2026022400009_01-31/index.html",
+    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/H260302.jpg",
     "bank": "中國信託",
     "category": "旅遊玩家"
   },
@@ -658,8 +679,8 @@
     "category": "更多優惠"
   },
   {
-    "title": "【中信卡】預借現金，出門在外有備無患",
-    "url": "https://mkt.ctbcbank.com/long/creditcard/N2025051900001_01/index.html",
+    "title": "【中信卡】約定分期，大額自動幫你分",
+    "url": "https://mkt.ctbcbank.com/long/creditcard/N2026081400008_01/index.html",
     "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/OLIMIT99.jpg",
     "bank": "中國信託",
     "category": "更多優惠"

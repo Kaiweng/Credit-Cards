@@ -1,6 +1,6 @@
 [
   {
-    "title": "45",
+    "title": "57",
     "url": "https://mkt.ctbcbank.com/long/creditcard/eztable/index.html",
     "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/Redeem000096.jpg",
     "bank": "中國信託",
@@ -28,6 +28,13 @@
     "category": "餐飲優惠"
   },
   {
+    "title": "【中信卡】高雄中央公園英迪格酒店",
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/foodsedm/index.html",
+    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/INDIGO_400x240.jpg",
+    "bank": "中國信託",
+    "category": "餐飲優惠"
+  },
+  {
     "title": "【中信卡】饗饗/旭集/URBAN PARADISE保留位",
     "url": "https://mkt.ctbcbank.com/long/creditcard/eztable/index.html",
     "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/EZTABLE2.jpg",
@@ -45,6 +52,13 @@
     "title": "【中信卡】台北艾麗酒店",
     "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/foodsedm/content1-1.html",
     "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/F202302.jpg",
+    "bank": "中國信託",
+    "category": "餐飲優惠"
+  },
+  {
+    "title": "【中信卡】君品酒店",
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/foodsedm/index.html",
+    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/PALAISdeCHINE_400x240.jpg",
     "bank": "中國信託",
     "category": "餐飲優惠"
   },
@@ -70,6 +84,13 @@
     "category": "餐飲優惠"
   },
   {
+    "title": "【中信卡】臺中勤美洲際酒店",
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/foodsedm/index.html",
+    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/IHG_400x240.JPG",
+    "bank": "中國信託",
+    "category": "餐飲優惠"
+  },
+  {
     "title": "【中信卡】青花驕麻辣鍋",
     "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/wowapp/index.html",
     "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/WOW03.jpg",
@@ -77,9 +98,9 @@
     "category": "餐飲優惠"
   },
   {
-    "title": "【中信卡】臺中勤美洲際酒店",
-    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/foodsedm/content1-1.html",
-    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/F202331.jpg",
+    "title": "【中信卡】台糖長榮酒店(台南)",
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/foodsedm/index.html",
+    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/EVERGREENTAINAN_400x240.jpg",
     "bank": "中國信託",
     "category": "餐飲優惠"
   },
@@ -98,9 +119,23 @@
     "category": "餐飲優惠"
   },
   {
+    "title": "【中信卡】南方莊園渡假飯店",
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/foodsedm/index.html",
+    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/SOUTHGARDEN_400x240.jpg",
+    "bank": "中國信託",
+    "category": "餐飲優惠"
+  },
+  {
     "title": "【中信卡】陶板屋 和風創作料理",
     "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/wowapp/index.html",
     "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/WOW05.jpg",
+    "bank": "中國信託",
+    "category": "餐飲優惠"
+  },
+  {
+    "title": "【中信卡】茹曦酒店",
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/foodsedm/index.html",
+    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/ILLUME_400x240.jpg",
     "bank": "中國信託",
     "category": "餐飲優惠"
   },
@@ -119,58 +154,16 @@
     "category": "餐飲優惠"
   },
   {
+    "title": "【中信卡】涓豆腐",
+    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/foodsedm/index.html",
+    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/dubuhouse_400x240.jpg",
+    "bank": "中國信託",
+    "category": "餐飲優惠"
+  },
+  {
     "title": "【中信卡】台北凱撒大飯店",
     "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/foodsedm/content1-1.html",
     "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/F202327.jpg",
-    "bank": "中國信託",
-    "category": "餐飲優惠"
-  },
-  {
-    "title": "【中信卡】TASTy 西堤牛排",
-    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/wowapp/index.html",
-    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/WOW07.jpg",
-    "bank": "中國信託",
-    "category": "餐飲優惠"
-  },
-  {
-    "title": "【中信卡】福勝亭",
-    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/foodsedm/content2-1.html",
-    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/F202309.jpg",
-    "bank": "中國信託",
-    "category": "餐飲優惠"
-  },
-  {
-    "title": "【中信卡】品田牧場",
-    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/wowapp/index.html",
-    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/WOW08.jpg",
-    "bank": "中國信託",
-    "category": "餐飲優惠"
-  },
-  {
-    "title": "【中信卡】勝博殿",
-    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/foodsedm/content2-1.html",
-    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/F202310.jpg",
-    "bank": "中國信託",
-    "category": "餐飲優惠"
-  },
-  {
-    "title": "【中信卡】茹曦酒店",
-    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/foodsedm/content1-1.html",
-    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/F202332.jpg",
-    "bank": "中國信託",
-    "category": "餐飲優惠"
-  },
-  {
-    "title": "【中信卡】聚日式鍋物",
-    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/wowapp/index.html",
-    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/WOW09.jpg",
-    "bank": "中國信託",
-    "category": "餐飲優惠"
-  },
-  {
-    "title": "【中信卡】享鴨 烤鴨與中華料理",
-    "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/wowapp/index.html",
-    "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/WOW10.jpg",
     "bank": "中國信託",
     "category": "餐飲優惠"
   },
@@ -665,8 +658,8 @@
     "category": "更多優惠"
   },
   {
-    "title": "【中信卡】約定分期，大額自動幫你分",
-    "url": "https://mkt.ctbcbank.com/long/creditcard/N2026081400008_01/index.html",
+    "title": "【中信卡】預借現金，資金周轉好幫手",
+    "url": "https://mkt.ctbcbank.com/long/creditcard/N2025051900001_01/index.html",
     "image": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/offer/OLIMIT99.jpg",
     "bank": "中國信託",
     "category": "更多優惠"
@@ -742,7 +735,7 @@
     "category": "信用卡優惠"
   },
   {
-    "title": "CUBE信用卡，美味與回饋上桌！",
+    "title": "國泰世華饗美食 | CUBE美食家",
     "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/dining/202612/cubedining_2027.html",
     "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/Dining/2027%E7%BE%8E%E9%A3%9F%E5%AE%B6KV_1050x630.jpg",
     "bank": "國泰世華",
@@ -752,6 +745,13 @@
     "title": "CUBE慶生月Q1活動",
     "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/dining/202701/cube_birthday_2027Q1.html",
     "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/Dining/BD-group-2026Q4-1.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "全家便利商店實體門市 滿額贈Fa點活動",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202612/202612_familymart.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/Shopping/2024q2_familymart.jpg",
     "bank": "國泰世華",
     "category": "信用卡優惠"
   },
@@ -1410,6 +1410,13 @@
     "title": "台塑指定通路刷CUBE信用卡，享專屬購物優惠。",
     "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/shopping/202606/FPG2026.html",
     "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/Shopping/%E5%8F%B0%E5%A1%91%E5%84%AA%E6%83%A0.jpg",
+    "bank": "國泰世華",
+    "category": "信用卡優惠"
+  },
+  {
+    "title": "CUBE信用卡，美味與回饋上桌！",
+    "url": "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/dining/202604/cube_dining.html",
+    "image": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/overview/credit-card/Dining/%E9%A4%90%E9%A3%B2%E6%B4%BB%E5%8B%95%E4%B8%BB%E8%A6%96%E8%A6%BA-1050x630.jpg",
     "bank": "國泰世華",
     "category": "信用卡優惠"
   },
@@ -2215,6 +2222,13 @@
     "title": "STUDIO A 玉山信用卡 刷卡最高享30期0利率",
     "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=0005",
     "image": "https://www.esunbank.com/-/media/ESUNBANK-Mobile/Images/Discount/shops/D_3C/0005.jpg?h=532&w=532&hash=C5FD0480050131730C94734BB7D31A74",
+    "bank": "玉山銀行",
+    "category": "全台優惠"
+  },
+  {
+    "title": "特力屋 新年刷玉山信用卡消費最高贈500元電子折價券，刷玉山Unicard同享百大優惠 !",
+    "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=5003",
+    "image": "https://www.esunbank.com/-/media/ESUNBANK-Mobile/Images/Discount/shops/F_Lifestyle/532_5003.jpg?h=532&w=532&hash=CE6DC63F4586E0E84D6AE2BE3E77E3DC",
     "bank": "玉山銀行",
     "category": "全台優惠"
   },
